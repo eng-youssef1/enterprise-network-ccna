@@ -46,7 +46,7 @@ This capstone project demonstrates end-to-end enterprise networking across multi
 ## Repository Contents
 
 - [`Network_Design_Verification_Report.pdf`](Network_Design_Verification_Report.pdf) — Full design & verification report
-- [`Suuply chain Network.pkt`](Suuply%20chain%20Network.pkt) — Cisco Packet Tracer topology file
+- [`Supply_Chain_Network.pkt`](Supply_Chain_Network.pkt) — Cisco Packet Tracer topology file
 - Verification screenshots (`Screenshot 2026-09-30 *.png`)
 
 <details>
